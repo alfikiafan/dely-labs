@@ -35,11 +35,11 @@ useSeoMeta({
 			</p>
 
 			<a
-				href="mailto:hello@delylabs.com"
+				href="mailto:hello@alfiki.my.id"
 				class="inline-flex items-center gap-3 rounded-full bg-primary-600 px-8 py-4 text-base font-bold text-white shadow-lg shadow-primary-500/20 hover:bg-primary-500 hover:scale-105 transition-all duration-300"
 			>
 				<Icon name="lucide:send" size="20" />
-				hello@delylabs.com
+				hello@alfiki.my.id
 			</a>
 
 			<p class="mt-8 text-sm text-gray-500">

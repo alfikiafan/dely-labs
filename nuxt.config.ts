@@ -12,7 +12,7 @@ export default defineNuxtConfig({
 	],
 
 	i18n: {
-		baseUrl: "https://delylabs.com",
+		baseUrl: "https://delylabs.alfiki.my.id",
 		locales: [
 			{
 				code: "en",

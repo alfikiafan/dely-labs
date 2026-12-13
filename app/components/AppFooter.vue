@@ -4,10 +4,10 @@ const { locale } = useI18n();
 
 const products = [
 	{ name: "Dely PDF", href: "https://delypdf.com", trailingSlash: true },
-	{ name: "Dely Kit", href: "https://kit.delylabs.com" },
-	{ name: "Dely Compare", href: "https://compare.delylabs.com" },
-	{ name: "Dely Terbilang", href: "https://terbilang.delylabs.com" },
-	{ name: "Dely Sign", href: "https://sign.delylabs.com" },
+	{ name: "Dely Kit", href: "https://kit.alfiki.my.id" },
+	{ name: "Dely Compare", href: "https://compare.alfiki.my.id" },
+	{ name: "Dely Terbilang", href: "https://terbilang.alfiki.my.id" },
+	{ name: "Dely Sign", href: "https://sign.alfiki.my.id" },
 ];
 
 const socials = [
